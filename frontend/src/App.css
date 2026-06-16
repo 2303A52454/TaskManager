@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1400px;
+  margin: auto;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.task-form {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.task-form input,
+.task-form select {
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+}
+
+.task-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: rgba(
+    255,
+    255,
+    255,
+    0.2
+  );
+
+  backdrop-filter: blur(15px);
+
+  border-radius: 20px;
+
+  padding: 25px;
+
+  color: white;
+
+  text-align: center;
+}
+
+.stat-card h2 {
+  font-size: 2rem;
+}
+
+.toolbar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.toolbar input,
+.toolbar select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+.task-container {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.task-card {
+  background: rgba(
+    255,
+    255,
+    255,
+    0.25
+  );
+
+  backdrop-filter: blur(15px);
+
+  border-radius: 25px;
+
+  padding: 20px;
+
+  color: white;
+
+  transition: 0.3s;
+}
+
+.task-card:hover {
+  transform: translateY(-5px);
+}
+
+.priority-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 50px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.urgent {
+  background: #ff4d4f;
+}
+
+.high {
+  background: #ff7a45;
+}
+
+.medium {
+  background: #faad14;
+}
+
+.low {
+  background: #52c41a;
+}
+
+.btn-group {
+  margin-top: 15px;
+}
+
+.complete-btn,
+.delete-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.complete-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .toolbar {
+    flex-direction: column;
+  }
+}
